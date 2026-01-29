@@ -1,0 +1,27 @@
+# Core LangChain dependencies
+langchain==0.3.25
+langchain-chroma==0.2.3
+langchain-core==0.3.58
+langchain-ollama==0.3.2
+
+# Vector store
+chromadb==0.6.3
+chroma-hnswlib==0.7.6
+
+# Ollama
+ollama==0.4.8
+
+# PDF processing
+pdf2image==1.17.0
+PyPDF2==3.0.1
+pytesseract==0.3.10
+
+# Excel export
+openpyxl==3.1.2
+
+# Text processing
+nltk==3.9.1
+
+# Additional utilities
+python-dotenv==1.0.0
+tqdm==4.67.1

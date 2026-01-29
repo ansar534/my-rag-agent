@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+# Chroma vector DB
+chroma_langchain_db/
+
+# Logs / outputs
+conversation_log.xlsx
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
